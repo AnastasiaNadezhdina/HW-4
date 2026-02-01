@@ -57,7 +57,7 @@ public class Main {
         if (numberOfSeats <= 60) {
             System.out.println("В вагоне есть сидячее место" + "\n");
         }
-        if (numberOfSeats > 60 && numberOfSeats <= 120) {
+        if (numberOfSeats > 60 && numberOfSeats <= 102) {
             System.out.println("В вагоне есть стоячее место" + "\n");
         } else {
             System.out.println("Вагон полностью забит" + "\n");
